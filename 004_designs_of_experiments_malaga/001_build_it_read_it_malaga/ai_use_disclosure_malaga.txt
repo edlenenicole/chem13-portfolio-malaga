@@ -1,0 +1,3 @@
+The following artificial intelligence are used in the activities:
+ChatGPT (OpenAI) - Used to help understand the terminologies, graphs, and other supplementary material to accomplish the required tasks. 
+                - Create, rewrite, and recheck the student's works and ideas. Helped improve what was initially written through a given prompt.
