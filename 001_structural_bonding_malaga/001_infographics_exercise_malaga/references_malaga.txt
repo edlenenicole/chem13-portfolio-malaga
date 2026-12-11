@@ -1,0 +1,11 @@
+1. National Center for Biotechnology Information. (n.d.). PubChem compound summary for CID 5280489, beta-carotene. PubChem. https://pubchem.ncbi.nlm.nih.gov/compound/5280489
+
+2. National Center for Biotechnology Information. (n.d.). PubChem compound summary for CID 440917, (+)-limonene. PubChem. https://pubchem.ncbi.nlm.nih.gov/compound/440917
+
+3. National Center for Biotechnology Information. (n.d.). PubChem compound summary for CID 2519, caffeine. PubChem. https://pubchem.ncbi.nlm.nih.gov/compound/2519
+
+4. International Labour Organization. (n.d.). Caffeine: International Chemical Safety Card 0405. https://www.ilo.org/dyn/icsc/showcard.display?p_card_id=0405
+
+5. National Cancer Institute. (n.d.). Lung cancer prevention (PDQ®): Beta-carotene supplementation and lung cancer risk. https://www.cancer.gov/types/lung/hp/lung-prevention-pdq
+
+6. Redmond, T. M., Gentleman, S., Duncan, T., Yu, S., Wiggert, B., Gantt, E., & Cunningham, F. X., Jr. (2001). Identification, expression, and substrate specificity of a mammalian beta-carotene 15,15′-dioxygenase. Journal of Biological Chemistry, 276(9), 6560–6565. https://doi.org/10.1074/jbc.M009030200
