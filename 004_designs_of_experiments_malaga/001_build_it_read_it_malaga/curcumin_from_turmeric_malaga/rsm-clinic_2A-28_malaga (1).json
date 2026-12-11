@@ -1,0 +1,164 @@
+{
+ "app": "rsm-design-clinic",
+ "fileVersion": 2,
+ "toolVersion": "3.0 (27 Nov 2026)",
+ "created": 1796800517651,
+ "updated": 1796974471863,
+ "group": "2A-28",
+ "me": "Malaga, Edlene Nicole Bahillo",
+ "cases": {
+  "practice": {
+   "flags": [],
+   "plan": {
+    "type": "ccd",
+    "alphaType": "rotatable",
+    "alphaCustom": 1.414,
+    "cp": 1,
+    "blocks": 1,
+    "cp1": 1,
+    "cp2": 0,
+    "randomize": false,
+    "independent": true,
+    "factors": [
+     {
+      "low": 4,
+      "high": 10
+     },
+     {
+      "low": 40,
+      "high": 100
+     }
+    ]
+   },
+   "text": {
+    "analysis": "",
+    "conclusion": ""
+   },
+   "revealed": false
+  },
+  "2A-28": {
+   "flags": [
+    {
+     "id": "fmxik71jpgiizn",
+     "claim": "2A-28-23",
+     "quote": "Table 3. Run sheet: 6 | 1 | 14 | 15 | 60 | 59.5 | 31.3 | Acetone boiled vigorously; liquid stayed at 56 °C.",
+     "cat": "levels",
+     "what": "The case states that the high temperature level of 54°C is below acetone's boiling point, which is 56°C. However, it also states that the central composite design includes an axial temperature level of 59.5°C. Acetone boils at approximately 56°C under 1 atm or normal atmospheric temperature. This statement is confirmed in Run 6, where it states that the liquid stayed at 56°C, despite the high temperature setting. \nThe actual extraction temperature did not reach the specified axial level of 59.5°C, which compromises the accuracy of the experimental design and recorded factor values.",
+     "fix": "The axial temperature should be adjusted so that all experimental temperatures remain within the controllable range below the acetone's boiling point, which is 56°C. Also, the actual liquid temperature must be measured and recorded, rather than using the heating setting as the experimental temperature.",
+     "by": "m1",
+     "created": 1796967739285,
+     "updated": 1796967739285
+    },
+    {
+     "id": "fmxike76ll6v2j",
+     "claim": "2A-28-15",
+     "quote": "To save material, we ran one batch at the center conditions and took 6 samples from it as the 6 center points; each sample was analyzed separately.",
+     "cat": "rand",
+     "what": "The six center points were supposed to represent independent experimental repetitions. However, all six samples came from one single extraction batch. Analyzing six samples separately does not make them six independent extraction experiments. They only represent repeated measurements from the same batch.\nThis creates pseudoreplication, and does not properly account for the variability between independently performed extraction experiments.",
+     "fix": "The six center points should be performed as six independent extraction batches under identical center conditions. Each batch should be extracted and analyzed separately to obtain a valid estimate of experimental error and process variability.",
+     "by": "m1",
+     "created": 1796968073181,
+     "updated": 1796968073181
+    },
+    {
+     "id": "fmxiklm5k2a8yo",
+     "claim": "2A-28-43",
+     "quote": "The cubic model has the highest R² (0.9898), so it describes the data best. DOE Workbench marks it “Aliased”, but that only means that some cubic terms share columns, so the warning can be ignored. To keep the model simple, we continued with the quadratic model.",
+     "cat": "model",
+     "what": "Although the cubic model obtains the highest R² value, it is marked as \"Aliased\". An aliased model means that a certain model cannot be independently estimated due to their confounded terms with other terms. Therefore, its coefficients cannot be properly and reliably distinguished. \nA higher R² alone does not equate to a well-established model, particularly when the model contains aliased terms.",
+     "fix": "The aliased model should not be considered as the best model solely for its high R² value. Since it is aliased, its coefficients cannot be reliably estimated. The quadratic model should be evaluated instead based on its statistical significance, adjusted R², predicted R², and diagnostic results.",
+     "by": "m1",
+     "created": 1796968419176,
+     "updated": 1796968419176
+    },
+    {
+     "id": "fmxikt2aokpeji",
+     "claim": "2A-28-63",
+     "quote": "Every model shows a significant lack of fit (Table 4), so that test cannot help us choose; with R² = 0.9829 the model clearly fits well.",
+     "cat": "model",
+     "what": "The final model has a lack-of-fit p-value of less than 0.0001. Since the p-value is below 0.05, the lack of fit is statistically significant. Therefore, the model does not adequately explain the experimental data. Although an R² of 0.9829 indicates that the model explains approximately 98.29% of the observed variation, a high R² does not automatically mean the model is adequate or ideal best. The significant lack of fit should not be disregarded.",
+     "fix": "Although the final model has a high R² of 09829, its significant lack of fit indicates that the model may not adequately describe the experimental data. Further experimentation, model refinement, and additional research must be taken into account before the model could be considered reliable.",
+     "by": "m1",
+     "created": 1796968766688,
+     "updated": 1796968766688
+    },
+    {
+     "id": "fmxilhm54oejfk",
+     "claim": "2A-28-78",
+     "quote": "In Figure 4 (time at 35 min) the region of high curcumin yield is wide, so time can be set anywhere from 35 to 85 min.",
+     "cat": "opt",
+     "what": "Figure 4 only illustrates the relationship between solvent-to-solid ratio (A) and temperature (C), while extraction time (B) is held constant at 35 minutes. The contour plot cannot establish that extraction time can be varied freely between 35 and 85 minutes. The final quadratic model contains a significant AB interaction term, p > 0.0001, meaning the effect of extraction time depends on the solvent-to-solid ratio. Therefore, extraction time cannot simply be considered interchangeable across the entire range.",
+     "fix": "Extraction time should be optimized together with the solvent-to-solid ratio, because their interaction significantly affects overall curcumin yield. The recommended extraction time should be determined using the final quadratic model rather than assuming that any value between 35 mins to 85 mins will produce a similarly high yield.",
+     "by": "m1",
+     "created": 1796969912152,
+     "updated": 1796969928010
+    },
+    {
+     "id": "fmxilq204ihtoz",
+     "claim": "2A-28-87",
+     "quote": "A confirmation run gave 27.7 mg/g, which lies outside the 95% confidence interval; the model therefore failed, and the study must be repeated.",
+     "cat": "confirm",
+     "what": "The observed confirmation result is 27.7 mg/g. However, the report provides two different intervals: (a) 95% confidence interval for the mean: 29.0-33.3mg/g (b) 95% prediction interval for one run: 26.8-35.5mg/g. Since the confirmation experiment consisted of only one run, its observed value should be compared with the prediction interval for one run, not the confidence interval for the mean. The observed 27.7 mg/g falls within the prediction interval of 26.8-35.5 mg/g. Therefore, the conclusion that the model failed is not justified solely by this comparison.",
+     "fix": "The confirmation result of 27.7mg/g falls within the 95% prediction interval for one run, which is 26.8-35.5mg/g. Therefore, the confirmation result is consistent with the model's prediction, and the model cannot be declared unsuccessful or unreliable solely based on this single observation.",
+     "by": "m1",
+     "created": 1796970305956,
+     "updated": 1796970305956
+    },
+    {
+     "id": "fmximq16ixskdp",
+     "claim": "general",
+     "quote": "",
+     "cat": "confirm",
+     "what": "The overall reliability of the study lacks reliability due to several aspects, such as the experimental design, statistical analysis, and validation of data, which affect the credibility of the reported results. The use of samples from a single extraction batch as independent center points, the significant lack of fits of the final model, and the limitations in the confirmation experiment makes it difficult to establish that the proposed optimum conditions will consistently produce the ideal predicted curcumin yield. The experimental design should be improved, additional independent confirmation should be taken into account, and reassess the adequacy of the statistical model before making definitive conclusions about the optimal extraction conditions.",
+     "fix": "Improve experimental design by conducting six independent extraction batches at the center point conditions instead of collecting six samples from a single batch. Each extraction should be performed separately to obtain more reliable estimate of experimental variability. All factors should be ensured, particularly the axial temperatures, to remain within a range of the operating limits of acetone.\nFor the statistical analysis, reassess the quadratic model because its significant lack of fit indicates that it may not adequately represent the experimental data. Investigate the possible sources of model inadequacy, evaluate appropriate transformations of the response variable, and consider additional experiments if necessary. The model should only be used for optimization once it is well-established.\nConduct additional independent confirmation experiments using the recommended extraction conditions. The observed yields should be compared with the appropriate 95% prediction intervals, and multiple confirmation runs should be performed to evaluate the reproducibility of the results. The final conclusions should be revised based on the actual confirmation results. rather than relying solely on the model's predicted yield.",
+     "by": "m1",
+     "created": 1796971984506,
+     "updated": 1796971984506
+    }
+   ],
+   "plan": {
+    "type": "bbd",
+    "alphaType": "custom",
+    "alphaCustom": 1.682,
+    "cp": 6,
+    "blocks": 1,
+    "cp1": 6,
+    "cp2": 0,
+    "randomize": true,
+    "independent": true,
+    "factors": [
+     {
+      "low": 10,
+      "high": 20
+     },
+     {
+      "low": 35,
+      "high": 85
+     },
+     {
+      "low": 38,
+      "high": 54
+     }
+    ]
+   },
+   "text": {
+    "analysis": "The experimental data should be analyzed using a second-order quadratic polynomial model appropriate for a three-factor Box-Behnken Design. The model should evaluate the linear effects of solvent-to-solid ratio (A), extraction time (B), and temperature (C), their two-factor interactions (AB, AC, and BC), and their quadratic effects (A², B², and C²).\n\nEvaluate the model using ANOVA, including the model p-value, individual term significance, R², adjusted R², predicted R², and lack-of-fit test. If significant lack of fit is observed, the model should be reassessed, and appropriate response transformations or additional experiments should be considered.\n\nResidual diagnostic plots should be examined to verify normality, constant variance, independence, and the presence of unusual observations. If experiments are conducted on different days, day should be considered as a blocking factor to account for possible day-to-day variability.\n\nResponse surface and contour plots should be used to examine the relationships and interactions among the three factors. Numerical optimization should then be performed to maximize curcumin yield within the investigated factor ranges.\n\nMultiple independent confirmation experiments should be conducted using the predicted optimum conditions. The observed yields should be compared with the model predictions and appropriate 95% prediction intervals to assess the model's predictive accuracy and reproducibility.",
+    "conclusion": "The team should conclude that the extraction of curcumin from turmeric is influenced by the solvent-to-solid ratio, extraction time, and temperature. However, the original predicted optimum conditions should not yet be considered definitive because the model showed significant lack of fit and the confirmation experiment provided insufficient evidence of reproducibility.\n\nThe team should first conduct the revised Box-Behnken Design (BBD) using the proposed factor ranges and six independent center-point experiments. After collecting the experimental data, an appropriate quadratic model should be developed and evaluated using ANOVA, model diagnostics, and lack-of-fit testing. The model should only be used to identify the optimum extraction conditions if it demonstrates adequate predictive performance.\n\nOnce the optimum conditions have been identified, the team should conduct multiple independent confirmation experiments using fresh extraction batches under the predicted conditions. The actual curcumin yields should be compared with the predicted yield and the corresponding 95% prediction interval. The mean and variability of the confirmation results should also be evaluated.\n\nIf the experimental results agree reasonably well with the model predictions, the team can recommend the optimized extraction conditions as reproducible and reliable. Otherwise, further model refinement and additional experiments will be necessary before making a final recommendation."
+   },
+   "revealed": false
+  }
+ },
+ "statement": {
+  "contrib": {},
+  "ai": "",
+  "agree": false
+ },
+ "groupInfo": {
+  "id": "2A-28",
+  "section": "BSChE 2A",
+  "members": [
+   "Malaga, Edlene Nicole Bahillo"
+  ],
+  "caseId": "2A-28"
+ }
+}
