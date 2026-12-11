@@ -1,0 +1,2 @@
+ChatGPT (OpenAI) - used to layout the infographics.
+Google Gemini - to provide possible sources of information, as well as simplifying the provided information used in the prompt.
